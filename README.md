@@ -139,7 +139,7 @@ On first run, the tool creates or updates:
 
 > Security note: do not commit private keys to source control (`poc-ca.p12`, `poc-jwk-private.json`).
 
-## Running against real SAP (what you need)
+## Running against real SAP
 
 To test end-to-end with SAP on-prem instead of the mock server, SAP must provide:
 
@@ -161,4 +161,4 @@ Once those are in place, update only:
 
 ## License
 
-POC / internal use.
+POC / internal use only.
