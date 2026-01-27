@@ -1,8 +1,11 @@
 {
   "name": "sap-mock",
   "version": "1.0.0",
-  "description": "A SAP mock server for testing purposes",
+  "type": "module",
   "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
   "dependencies": {
     "express": "^4.18.3"
   }
